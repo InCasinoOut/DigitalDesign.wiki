@@ -1,11 +1,4 @@
-<!DOCTYPE HTML>
-<html>
 
-<head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--Fix to get Windows Phone 8 to render CSS3 and Media Queries-->
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>[*info.subject_line*]</title>
 <style type="text/css">
 
         @media only screen and (max-width:649px) {
@@ -200,8 +193,7 @@
     
         }
     </style>
-</head>
-<body>
+
     
      <table bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" width="100%">
                     <tr>
@@ -241,5 +233,3 @@
                         </td>
          </tr>
 </table>
-</body>
-</html>
